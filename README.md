@@ -8,5 +8,5 @@ plans to eventually span it scope to:
 - school districts
 - counties
 
-## Data Collection and Data Verification Methodology
+## Data Sources and Verification
 Records are scraped from official municipal websites. Submissions are reviewed by community volunteers via [civicpatch.org](https://civicpatch.org), and automated checks flag records where changes exceed expected thresholds between scrapes. Data is provided as-is and may not reflect recent changes to elected officials.
