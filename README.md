@@ -2,7 +2,7 @@
 This repository contains issues, documentation, and future planning for CivicPatch.
 
 ## What is CivicPatch?
-TLDR: a collection of scraped records for elected officials at the municipal level, with 
+A collection of scraped records for elected officials at the municipal level, with 
 plans to eventually span it scope to:
 - election candidates (at the municipal level)
 - school districts
